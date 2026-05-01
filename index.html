@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <form id="formulario">
+            <h2>Registro</h2>
+            <div class="campo" id="campoApellido">
+                <label for="apellido">Apellido</label>
+                <input type="text" id="apellido" placeholder="Ingrese su apellido">
+                <span class="mensajeError" id="errorApellido"></span>
+            </div>
+            <div class="campo" id="campoNombre">
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" placeholder="Ingrese su nombre">
+                <span class="mensajeError" id="errorNombre"></span>
+            </div>
+            <div class="campo" id="campoDni">
+                <label for="dni">DNI</label>
+                <input type="text" id="dni" placeholder="Ingrese su DNI" maxlength="8">
+                <span class="mensajeError" id="errorDni"></span>
+            </div>
+            <div class="campo" id="campoEmail">
+                <label for="email">Correo electrónico</label>
+                <input type="text" id="email" placeholder="Ingrese su correo electrónico">
+                <span class="mensajeError" id="errorEmail"></span>
+            </div>
+            <div class="boton">
+                <button type="submit" id="btnRegistrar">Registrar</button>
+            </div>
+        </form>
+        
+        <div class="exito" id="panelExito">
+            <div class="iconoExito">✓</div>
+            <h2>¡Registro exitoso!</h2>
+            <p id="resumenDatos"></p>
+            <button type="button" onclick="reiniciar()">Nuevo registro</button>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+
+</body>
+</html>
